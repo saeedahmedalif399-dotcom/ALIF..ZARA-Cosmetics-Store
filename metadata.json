@@ -1,0 +1,6 @@
+{
+  "name": "ALIF..ZARA | Online Store + Admin",
+  "description": "Online store and admin panel for beauty, cosmetics, fashion, and lifestyle essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
